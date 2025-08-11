@@ -1,0 +1,1 @@
+This script gives you the comparison for Excel-to-Excel comparison, do a end-to-end comparison and give an output in a matched and mismatched form in Excel, and another is a fixed-width file comparison where you need to pass the file name and the width of the file and you will get a comparison report.
